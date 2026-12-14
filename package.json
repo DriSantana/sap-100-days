@@ -1,0 +1,5 @@
+{
+  "devDependencies": {
+    "@abaplint/transpiler": "^2.15.2"
+  }
+}
